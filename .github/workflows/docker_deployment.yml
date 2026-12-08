@@ -56,8 +56,4 @@ jobs:
           ssh remote_host "docker ps -a"                         # remote_host as defined in ~/.ssh/config
           ssh remote_host "docker ps -q | xargs -r docker stop"  # stops any running container
           ssh remote_host "docker pull ${IMAGE_NAME}"
-<<<<<<< HEAD
           ssh remote_host "docker run -d -p 80:80 ${IMAGE_NAME}:latest"
-=======
-          ssh remote_host "docker run -d -p 80:80 ${IMAGE_NAME}:latest"
->>>>>>> 4cf6517c502ed56c520c6dde6571c895038caa30
